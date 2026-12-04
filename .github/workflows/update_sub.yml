@@ -1,10 +1,10 @@
 name: Auto Update Clash Subscription
 
 on:
-  # schedule:
-    # Запуск каждые 12 часов
-    # - cron: '0 */12 * * *'
+  schedule:
+    - cron: '0 */6 * * *'
   workflow_dispatch:
+
 
 
 permissions:
