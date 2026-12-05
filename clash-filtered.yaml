@@ -8,7 +8,14 @@ mode: rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-- name: 🇦🇺 AU - vless 1
+- cipher: chacha20-ietf-poly1305
+  name: 🇦🇹 AT - ss 1
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  port: 8388
+  server: 152.53.1.57
+  type: ss
+  udp: true
+- name: 🇦🇺 AU - vless 2
   network: tcp
   port: 443
   server: 82.117.225.12
@@ -18,35 +25,42 @@ proxies:
   type: vless
   udp: true
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- cipher: aes-256-gcm
-  name: 🇨🇭 CH - ss 2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.166.88.127
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
+- cipher: chacha20-ietf-poly1305
   name: 🇨🇭 CH - ss 3
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 186.190.215.251
+  password: ncIkubmoDGslAA
+  port: 443
+  server: 208.69.78.133
   type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🇨🇭 CH - ss 4
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 79.127.184.75
+  server: 79.127.184.104
   type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🇨🇭 CH - ss 5
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 79.127.184.75
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇨🇭 CH - ss 6
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 23.166.88.189
   type: ss
   udp: true
-- name: 🇩🇪 DE - vless 6
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 DE - ss 7
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: leviko-de7253.shopingggg.ir
+  type: ss
+  udp: true
+- name: 🇩🇪 DE - vless 8
   network: tcp
   port: 49313
   server: 159.195.207.238
@@ -54,60 +68,80 @@ proxies:
   udp: true
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - cipher: aes-256-gcm
-  name: 🇩🇪 DE - ss 7
-  password: XKFKl2rULjIp74
-  port: 8008
-  server: 185.226.172.8
+  name: 🇩🇪 DE - ss 9
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 193.108.116.98
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 DE - vmess 8
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 DE - ss 10
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  port: 443
+  server: 63.179.5.211
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪 DE - ss 11
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 16.61.237.83
+  type: ss
+  udp: true
+- name: 🇩🇪 DE - hysteria2 12
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  skip-cert-verify: true
+  sni: mother-earth.fyi%23
+  type: hysteria2
+- flow: xtls-rprx-vision
+  name: 🇩🇪 DE - vless 13
   network: tcp
-  port: 1270
-  server: 185.177.229.95
-  servername: xmfhlpy.com
+  port: 9443
+  server: 111.235.151.68
+  servername: demsn.welnax.ir
   skip-cert-verify: false
   tls: true
-  type: vmess
+  type: vless
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 7a46821a-fbd6-36e8-6a92-31b25d114920
 - cipher: chacha20-ietf-poly1305
-  name: 🇪🇸 ES - ss 9
-  password: WSyL4XTwNsdv
-  port: 443
-  server: 108.181.121.178
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇪🇸 ES - ss 10
+  name: 🇪🇸 ES - ss 14
   password: qItG8SueYQcP
   port: 443
   server: 108.181.121.170
   type: ss
   udp: true
+- name: 🇫🇷 FR - hysteria2 15
+  password: github.com/Alvin9999-newpac/fanqiang
+  port: 60111
+  server: 62.210.7.139
+  skip-cert-verify: true
+  sni: www.bing.com
+  type: hysteria2
+- name: 🇫🇷 FR - hysteria2 16
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 13.36.234.11
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
 - cipher: aes-256-gcm
-  name: 🇫🇷 FR - ss 11
+  name: 🇫🇷 FR - ss 17
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇫🇷 FR - ss 18
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 167.17.64.27
   type: ss
   udp: true
-- cipher: aes-128-gcm
-  name: 🇫🇷 FR - ss 12
-  password: RA8GRAWvNldIys+CmDluhEdSZKSFk0IQ
-  port: 19327
-  server: 62.210.101.87
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇫🇷 FR - ss 13
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.137.99.183
-  type: ss
-  udp: true
-- name: 🇫🇷 FR - vless 14
+- name: 🇫🇷 FR - vless 19
   network: tcp
   port: 443
   server: 45.80.215.8
@@ -117,28 +151,7 @@ proxies:
   type: vless
   udp: true
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- cipher: aes-256-gcm
-  name: 🇫🇷 FR - ss 15
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.22
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇫🇷 FR - ss 16
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.162.152.22
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇫🇷 FR - ss 17
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.17.64.175
-  type: ss
-  udp: true
-- name: 🇬🇧 GB - vless 18
+- name: 🇬🇧 GB - vless 20
   network: tcp
   port: 4443
   server: 57.129.131.200
@@ -146,38 +159,24 @@ proxies:
   udp: true
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - cipher: aes-256-gcm
-  name: 🇬🇧 GB - ss 19
+  name: 🇬🇧 GB - ss 21
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 38.114.120.221
+  server: 142.202.51.22
   type: ss
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: 🇬🇧 GB - ss 20
-  password: kvItugYB8skWJedaiCeG7V9E86600NnyKgDutOYoo5c=
-  port: 61312
-  server: 129.151.82.68
+- cipher: rc4-md5
+  name: 🇬🇧 GB - ss 22
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 146.70.61.18
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT - ss 21
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT - ss 22
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇮🇹 IT - ss 23
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.72
+- cipher: aes-256-cfb
+  name: 🇮🇪 IE - ss 23
+  password: amazonskr05
+  port: 443
+  server: 3.250.223.188
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -191,130 +190,203 @@ proxies:
   name: 🇮🇹 IT - ss 25
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.90
+  server: 202.50.253.81
   type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🇮🇹 IT - ss 26
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.54
+  server: 202.50.253.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT - ss 27
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT - ss 28
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇮🇹 IT - ss 29
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
   type: ss
   udp: true
 - cipher: aes-256-cfb
-  name: 🇮🇹 IT - ss 27
-  password: b8KkNDjEd5QqFyRm
-  port: 9002
-  server: 91.201.65.122
-  type: ss
-  udp: true
-- cipher: aes-128-cfb
-  name: 🇳🇱 NL - ss 28
-  password: shadowsocks
+  name: 🇲🇾 MY - ss 30
+  password: amazonskr05
   port: 443
-  server: 109.201.152.181
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL - ss 29
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.156
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL - ss 30
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.35
+  server: 47.254.200.156
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 NL - ss 31
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 82.38.31.162
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.192
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 NL - ss 32
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.194
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.165
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 NL - ss 33
-  password: QCXDxuDlTTMD7jtgHUjIoj
+  password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
-  server: 193.29.139.168
+  server: 82.38.31.39
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 NL - ss 34
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.212
+  password: Xd4G9xn7AgT88msCYC9MZfavMUqd3dWFNAvswi6KfaD9YcexptMbPn4cSECEMzDgvAMomAWJHyweqJer99ssMVYGH6TK8k4c
+  port: 40643
+  server: 216.172.144.199
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 NL - ss 35
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.186
+  server: 82.38.31.210
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🇳🇱 NL - ss 36
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.46
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL - ss 37
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.184
+  server: 82.38.31.195
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: 🇳🇱 NL - ss 38
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.198
-  type: ss
-  udp: true
-- flow: xtls-rprx-vision
-  name: 🇳🇱 NL - vless 39
-  network: tcp
-  port: 8443
-  server: 196.240.125.227
-  servername: api-v1-6b10251e.vmagnum.win
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-- flow: xtls-rprx-vision
-  name: 🇵🇱 PL - vless 40
-  network: tcp
+- name: 🇳🇱 NL - hysteria2 37
+  password: d4ca9415f0eac7897472e1e5b86d2e96
   port: 443
-  server: 45.194.66.177
-  servername: 31tawwo0.virtual-network.lol
+  server: promo.betust.net
   skip-cert-verify: false
-  tls: true
-  type: vless
+  sni: promo.betust.net
+  type: hysteria2
+- name: 🇳🇱 NL - hysteria2 38
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  port: 443
+  server: 50.7.38.243
+  skip-cert-verify: true
+  sni: promo.betust.net
+  type: hysteria2
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL - ss 39
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.218
+  type: ss
   udp: true
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
 - cipher: aes-256-gcm
-  name: 🇸🇪 SE - ss 41
+  name: 🇳🇱 NL - ss 40
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 138.199.55.243
+  server: 151.241.19.29
   type: ss
   udp: true
-- name: 🇸🇪 SE - vless 42
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL - ss 41
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.49
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL - ss 42
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 193.29.139.235
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇳🇱 NL - ss 43
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.186
+  type: ss
+  udp: true
+- name: 🇳🇱 NL - vless 44
+  network: tcp
+  port: 35546
+  server: 104.194.132.107
+  type: vless
+  udp: true
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
+- name: 🇳🇱 NL - vless 45
+  network: grpc
+  port: 443
+  server: 187.55.160.228
+  servername: dune-vale.cdn.cachefleet.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: c02437b5-e6cb-4359-8b0d-0ab6d2c49edf
+- flow: xtls-rprx-vision
+  name: 🇳🇱 NL - vless 46
+  network: tcp
+  port: 8443
+  server: 196.240.125.18
+  servername: api-v1-6b0eb825.vmagnum.win
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+- flow: xtls-rprx-vision
+  name: 🇳🇱 NL - vless 47
+  network: tcp
+  port: 8443
+  server: 196.240.125.226
+  servername: api-v1-6b0f0c5e.vmagnum.win
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
+- flow: xtls-rprx-vision
+  name: 🇵🇱 PL - vless 48
+  network: raw
+  port: 443
+  server: 87.239.135.46
+  servername: pl2.xt-game.top
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 31d62843-5a20-4a27-8555-914f643f7773
+- name: 🇵🇱 PL - vless 49
+  network: tcp
+  port: 443
+  server: 103.246.248.3
+  servername: pl.slopworks.co.uk
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2268adb8-613b-42ec-85d4-abc53051517b
+- cipher: aes-256-cfb
+  name: 🇵🇱 PL - ss 50
+  password: aQqJbtwFGcCCaeL3
+  port: 9063
+  server: 217.30.10.44
+  type: ss
+  udp: true
+- name: 🇸🇪 SE - vless 51
   network: grpc
   port: 48115
   server: 138.124.86.230
@@ -324,17 +396,17 @@ proxies:
   type: vless
   udp: true
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-- name: 🇸🇬 SG - vless 43
+- name: 🇸🇬 SG - vless 52
   network: ws
   port: 8080
-  server: 104.18.37.228
+  server: 8.6.112.86
   type: vless
   udp: true
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 44
-  network: tcp
+  name: 🇸🇬 SG - vmess 53
+  network: raw
   port: 18000
   server: 149.88.23.207
   type: vmess
@@ -342,7 +414,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 45
+  name: 🇸🇬 SG - vmess 54
   network: tcp
   port: 18000
   server: 149.88.23.202
@@ -351,7 +423,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 46
+  name: 🇸🇬 SG - vmess 55
   network: tcp
   port: 1270
   server: 149.88.107.51
@@ -362,35 +434,27 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: rc4-md5
-  name: 🇸🇬 SG - ss 47
+  name: 🇸🇬 SG - ss 56
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 128.1.186.132
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: 🇸🇬 SG - ss 48
+  name: 🇸🇬 SG - ss 57
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
-  server: 68.183.235.240
+  server: 68.183.227.4
   type: ss
   udp: true
-- name: 🇸🇬 SG - trojan 49
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
-  skip-cert-verify: true
-  sni: 173.234.15.84
-  type: trojan
-  udp: true
-- name: 🇸🇬 SG - vless 50
+- name: 🇸🇬 SG - vless 58
   network: ws
   port: 80
   server: support.zoom.us
   type: vless
   udp: true
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-- name: 🇸🇬 SG - vless 51
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+- name: 🇸🇬 SG - vless 59
   network: ws
   port: 443
   server: cloudzy.tvbs747.eu.cc
@@ -400,331 +464,7 @@ proxies:
   type: vless
   udp: true
   uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
-- name: 🇸🇬 SG - hysteria2 52
-  password: f87376e17da040ed04c9665ce8972930
-  port: 50160
-  server: 138.2.73.238
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-- cipher: rc4-md5
-  name: 🇸🇬 SG - ss 53
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 128.199.172.224
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇬 SG - ss 54
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇸🇬 SG - ss 55
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.235.122
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇬 SG - ss 56
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇸🇬 SG - ss 57
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.236
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇬 SG - ss 58
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-  udp: true
-- name: 🇸🇬 SG - vless 59
-  network: ws
-  port: 8080
-  server: 104.16.148.244
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
 - name: 🇸🇬 SG - vless 60
-  network: ws
-  port: 8080
-  server: 104.18.32.47
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 61
-  network: ws
-  port: 8080
-  server: 170.114.46.6
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 62
-  network: ws
-  port: 8080
-  server: support.zoom.us
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 63
-  network: ws
-  port: 8080
-  server: 188.114.98.0
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 64
-  network: ws
-  port: 8080
-  server: 172.64.155.209
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 65
-  network: ws
-  port: 8080
-  server: 8.6.112.86
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 66
-  network: ws
-  port: 8080
-  server: 188.114.99.0
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 67
-  network: ws
-  port: 8080
-  server: 170.114.45.6
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 68
-  network: ws
-  port: 8080
-  server: 104.18.33.45
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 69
-  network: ws
-  port: 8080
-  server: 104.18.30.133
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 70
-  network: ws
-  port: 443
-  server: 170.114.52.2
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-- name: 🇸🇬 SG - vless 71
-  network: ws
-  port: 443
-  server: www.zoom.us
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 72
-  network: ws
-  port: 443
-  server: sg-vm.5577472.xyz
-  servername: ''
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-- name: 🇸🇬 SG - hysteria2 73
-  password: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
-  port: 443
-  server: 67aa07d1-tpsyo0-u1vxv2-v3c2.sg7.hyhuawei.com
-  skip-cert-verify: false
-  sni: ''
-  type: hysteria2
-- name: 🇸🇬 SG - hysteria2 74
-  password: e3fdbd22-8c17-11ee-ace4-f23c913c8d2b
-  port: 443
-  server: 354dccb8-tpsyo0-tphxte-1h5u7.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: 354dccb8-tpsyo0-tphxte-1h5u7.sg7.hyhuawei.com
-  type: hysteria2
-- cipher: rc4-md5
-  name: 🇸🇬 SG - ss 75
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.4
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇸🇬 SG - ss 76
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.45
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇸🇬 SG - ss 77
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 128.1.186.73
-  type: ss
-  udp: true
-- name: 🇸🇬 SG - vless 78
-  network: ws
-  port: 8080
-  server: 172.64.146.66
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 79
-  network: ws
-  port: 8080
-  server: 172.64.150.28
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 80
-  network: ws
-  port: 8080
-  server: 104.18.41.190
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 81
-  network: ws
-  port: 8080
-  server: 104.16.149.244
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 82
-  network: ws
-  port: 8080
-  server: 172.64.154.211
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 83
-  network: ws
-  port: 8443
-  server: 141.193.213.20
-  servername: matrix.phonicsindia.mobi
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
-- name: 🇸🇬 SG - hysteria2 84
-  password: aed1cc24-351d-11ef-ba52-f23c9164ca5d
-  port: 443
-  server: e16b0a6f-tpneo0-u6diit-1rfon.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: e16b0a6f-tpneo0-u6diit-1rfon.sg7.hyhuawei.com
-  type: hysteria2
-- name: 🇸🇬 SG - hysteria2 85
-  password: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
-  port: 443
-  server: abb12ec5-tmm5c0-tmg311-141tv.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: abb12ec5-tmm5c0-tmg311-141tv.sg7.hyhuawei.com
-  type: hysteria2
-- name: 🇸🇬 SG - hysteria2 86
-  password: e4499a62-0cfe-11eb-ad8c-f23c9164ca5d
-  port: 443
-  server: 52f038c2-tputc0-u8ftyw-13x18.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: 52f038c2-tputc0-u8ftyw-13x18.sg7.hyhuawei.com
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: 🇸🇬 SG - ss 87
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.73
-  type: ss
-  udp: true
-- name: 🇸🇬 SG - vless 88
-  network: ws
-  port: 8080
-  server: 8.6.112.4
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - hysteria2 89
-  password: 8bb68d04-6973-11ee-b518-f23c9164ca5d
-  port: 443
-  server: 99f501e5-tpneo0-tpv2b9-1o8ak.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: 99f501e5-tpneo0-tpv2b9-1o8ak.sg7.hyhuawei.com
-  type: hysteria2
-- name: 🇸🇬 SG - hysteria2 90
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  port: 443
-  server: e6f56635-tpsyo0-tsdg75-tlhh.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: e6f56635-tpsyo0-tsdg75-tlhh.sg7.hyhuawei.com
-  type: hysteria2
-- name: 🇸🇬 SG - hysteria2 91
-  password: 9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9
-  port: 443
-  server: 4d949f5a-tpneo0-ttyyk7-1h0r9.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
-- name: 🇸🇬 SG - hysteria2 92
-  password: 5acc7a7c-d7ea-11eb-8673-f23c9164ca5d
-  port: 443
-  server: f0dc2b4c-tpneo0-u1dz9j-12hj8.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
-- name: 🇸🇬 SG - hysteria2 93
-  password: 40e084d6-0316-11f0-90e2-f23c913c8d2b
-  port: 443
-  server: b9555132-tpneo0-u0aht1-1rz5s.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: b9555132-tpneo0-u0aht1-1rz5s.sg7.hyhuawei.com
-  type: hysteria2
-- name: 🇸🇬 SG - hysteria2 94
-  password: d095ecc6-7b69-11eb-b77b-f23c913c8d2b
-  port: 443
-  server: b69452ac-tpsyo0-tvk1qn-19les.sg7.hyhuawei.com
-  skip-cert-verify: false
-  sni: b69452ac-tpsyo0-tvk1qn-19les.sg7.hyhuawei.com
-  type: hysteria2
-- name: 🇸🇬 SG - hysteria2 95
-  password: 3437f34e-1b77-11eb-8684-f23c913c8d2b
-  port: 443
-  server: 54f99e88-tpsyo0-unh4sc-xm0q.sg7.hyhuawei.com
-  skip-cert-verify: true
-  sni: 54f99e88-tpsyo0-unh4sc-xm0q.sg7.hyhuawei.com
-  type: hysteria2
-- name: 🇸🇬 SG - vless 96
   network: ws
   port: 443
   server: cdn.plumstatic.com
@@ -734,7 +474,293 @@ proxies:
   type: vless
   udp: true
   uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-- name: 🇹🇭 TH - vless 97
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG - ss 61
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG - ss 62
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+  udp: true
+- name: 🇸🇬 SG - vless 63
+  network: ws
+  port: 8080
+  server: 172.64.154.211
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 64
+  network: ws
+  port: 8080
+  server: 170.114.45.6
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 65
+  network: ws
+  port: 8080
+  server: 104.18.33.45
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 66
+  network: ws
+  port: 8080
+  server: 170.114.46.6
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 67
+  network: ws
+  port: 8080
+  server: 172.64.150.28
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 68
+  network: ws
+  port: 8080
+  server: 172.64.146.66
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 69
+  network: ws
+  port: 443
+  server: 170.114.52.2
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+- name: 🇸🇬 SG - hysteria2 70
+  password: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
+  port: 443
+  server: 67aa07d1-tpsyo0-u1vxv2-v3c2.sg7.hyhuawei.com
+  skip-cert-verify: false
+  sni: ''
+  type: hysteria2
+- cipher: rc4-md5
+  name: 🇸🇬 SG - ss 71
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.199.172.224
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇸🇬 SG - ss 72
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.235.240
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇸🇬 SG - ss 73
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.45
+  type: ss
+  udp: true
+- name: 🇸🇬 SG - vless 74
+  network: ws
+  port: 8080
+  server: 104.18.37.228
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 75
+  network: ws
+  port: 8080
+  server: 104.16.149.244
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 76
+  network: ws
+  port: 8080
+  server: 188.114.98.0
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 77
+  network: ws
+  port: 8080
+  server: 104.18.30.133
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 78
+  network: ws
+  port: 8080
+  server: 188.114.99.0
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 79
+  network: ws
+  port: 8080
+  server: support.zoom.us
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 80
+  network: ws
+  port: 8080
+  server: 104.24.197.20
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - hysteria2 81
+  password: ba64cdc5-c79a-326d-8e63-6903be8183a1
+  port: 443
+  server: 9fe5aa35-tpneo0-tqc4dn-2rrb.sg7.hyhuawei.com
+  skip-cert-verify: false
+  sni: 9fe5aa35-tpneo0-tqc4dn-2rrb.sg7.hyhuawei.com
+  type: hysteria2
+- name: 🇸🇬 SG - hysteria2 82
+  password: f87376e17da040ed04c9665ce8972930
+  port: 50160
+  server: 138.2.73.238
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+- name: 🇸🇬 SG - hysteria2 83
+  password: 94d40708-8273-11ea-8fc9-f23c913c8d2b
+  port: 443
+  server: 2580fc16-tmm5c0-tn28ki-mv7m.sg7.hyhuawei.com
+  skip-cert-verify: true
+  sni: 2580fc16-tmm5c0-tn28ki-mv7m.sg7.hyhuawei.com
+  type: hysteria2
+- name: 🇸🇬 SG - hysteria2 84
+  password: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
+  port: 443
+  server: abb12ec5-tmm5c0-tmg311-141tv.sg7.hyhuawei.com
+  skip-cert-verify: true
+  sni: abb12ec5-tmm5c0-tmg311-141tv.sg7.hyhuawei.com
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG - ss 85
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇸🇬 SG - ss 86
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.1.186.73
+  type: ss
+  udp: true
+- name: 🇸🇬 SG - vless 87
+  network: ws
+  port: 443
+  server: 104.21.68.62
+  servername: cdn.plumstatic.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+- name: 🇸🇬 SG - hysteria2 88
+  password: e3fdbd22-8c17-11ee-ace4-f23c913c8d2b
+  port: 443
+  server: 354dccb8-tpsyo0-tphxte-1h5u7.sg7.hyhuawei.com
+  skip-cert-verify: true
+  sni: 354dccb8-tpsyo0-tphxte-1h5u7.sg7.hyhuawei.com
+  type: hysteria2
+- name: 🇸🇬 SG - hysteria2 89
+  password: UTMHi2CdZDhmWKEeBcdL9r3q
+  port: 443
+  server: 156.59.254.122
+  skip-cert-verify: true
+  sni: sg.zen.fastline0927.com
+  type: hysteria2
+- cipher: 2022-blake3-aes-256-gcm
+  name: 🇸🇬 SG - ss 90
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+  port: 14384
+  server: 129.150.59.74
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG - ss 91
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-sg8131.shopingggg.ir
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇸🇬 SG - ss 92
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.236
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇸🇬 SG - ss 93
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.235.122
+  type: ss
+  udp: true
+- name: 🇸🇬 SG - trojan 94
+  password: Z5lvhmLqSc
+  port: 48994
+  server: 173.234.15.84
+  skip-cert-verify: true
+  sni: 173.234.15.84
+  type: trojan
+  udp: true
+- name: 🇸🇬 SG - vless 95
+  network: ws
+  port: 80
+  server: 170.114.46.6
+  type: vless
+  udp: true
+  uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
+- name: 🇸🇬 SG - vless 96
+  network: ws
+  port: 8080
+  server: 104.18.41.190
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 97
+  network: ws
+  port: 443
+  server: www.zoom.us
+  servername: matrix.phonicsindia.mobi
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+- name: 🇸🇬 SG - hysteria2 98
+  password: 28a8a4d0-3e02-11eb-a8bf-f23c91cfbbc9
+  port: 443
+  server: d51c93d3-tpsyo0-ts3rye-mrtr.sg7.hyhuawei.com
+  skip-cert-verify: true
+  sni: d51c93d3-tpsyo0-ts3rye-mrtr.sg7.hyhuawei.com
+  type: hysteria2
+- name: 🇸🇬 SG - vless 99
+  network: ws
+  port: 443
+  server: 172.67.191.35
+  servername: cdn.plumstatic.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+- name: 🇹🇭 TH - vless 100
   network: ws
   port: 80
   server: aisplay.ais.co.th
@@ -746,68 +772,68 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇦🇺 AU - vless 1
-  - 🇨🇭 CH - ss 2
+  - 🇦🇹 AT - ss 1
+  - 🇦🇺 AU - vless 2
   - 🇨🇭 CH - ss 3
   - 🇨🇭 CH - ss 4
   - 🇨🇭 CH - ss 5
-  - 🇩🇪 DE - vless 6
+  - 🇨🇭 CH - ss 6
   - 🇩🇪 DE - ss 7
-  - 🇩🇪 DE - vmess 8
-  - 🇪🇸 ES - ss 9
-  - 🇪🇸 ES - ss 10
-  - 🇫🇷 FR - ss 11
-  - 🇫🇷 FR - ss 12
-  - 🇫🇷 FR - ss 13
-  - 🇫🇷 FR - vless 14
-  - 🇫🇷 FR - ss 15
-  - 🇫🇷 FR - ss 16
+  - 🇩🇪 DE - vless 8
+  - 🇩🇪 DE - ss 9
+  - 🇩🇪 DE - ss 10
+  - 🇩🇪 DE - ss 11
+  - 🇩🇪 DE - hysteria2 12
+  - 🇩🇪 DE - vless 13
+  - 🇪🇸 ES - ss 14
+  - 🇫🇷 FR - hysteria2 15
+  - 🇫🇷 FR - hysteria2 16
   - 🇫🇷 FR - ss 17
-  - 🇬🇧 GB - vless 18
-  - 🇬🇧 GB - ss 19
-  - 🇬🇧 GB - ss 20
-  - 🇮🇹 IT - ss 21
-  - 🇮🇹 IT - ss 22
-  - 🇮🇹 IT - ss 23
+  - 🇫🇷 FR - ss 18
+  - 🇫🇷 FR - vless 19
+  - 🇬🇧 GB - vless 20
+  - 🇬🇧 GB - ss 21
+  - 🇬🇧 GB - ss 22
+  - 🇮🇪 IE - ss 23
   - 🇮🇹 IT - ss 24
   - 🇮🇹 IT - ss 25
   - 🇮🇹 IT - ss 26
   - 🇮🇹 IT - ss 27
-  - 🇳🇱 NL - ss 28
-  - 🇳🇱 NL - ss 29
-  - 🇳🇱 NL - ss 30
+  - 🇮🇹 IT - ss 28
+  - 🇮🇹 IT - ss 29
+  - 🇲🇾 MY - ss 30
   - 🇳🇱 NL - ss 31
   - 🇳🇱 NL - ss 32
   - 🇳🇱 NL - ss 33
   - 🇳🇱 NL - ss 34
   - 🇳🇱 NL - ss 35
   - 🇳🇱 NL - ss 36
-  - 🇳🇱 NL - ss 37
-  - 🇳🇱 NL - ss 38
-  - 🇳🇱 NL - vless 39
-  - 🇵🇱 PL - vless 40
-  - 🇸🇪 SE - ss 41
-  - 🇸🇪 SE - vless 42
-  - 🇸🇬 SG - vless 43
-  - 🇸🇬 SG - vmess 44
-  - 🇸🇬 SG - vmess 45
-  - 🇸🇬 SG - vmess 46
-  - 🇸🇬 SG - ss 47
-  - 🇸🇬 SG - ss 48
-  - 🇸🇬 SG - trojan 49
-  - 🇸🇬 SG - vless 50
-  - 🇸🇬 SG - vless 51
-  - 🇸🇬 SG - hysteria2 52
-  - 🇸🇬 SG - ss 53
-  - 🇸🇬 SG - ss 54
-  - 🇸🇬 SG - ss 55
+  - 🇳🇱 NL - hysteria2 37
+  - 🇳🇱 NL - hysteria2 38
+  - 🇳🇱 NL - ss 39
+  - 🇳🇱 NL - ss 40
+  - 🇳🇱 NL - ss 41
+  - 🇳🇱 NL - ss 42
+  - 🇳🇱 NL - ss 43
+  - 🇳🇱 NL - vless 44
+  - 🇳🇱 NL - vless 45
+  - 🇳🇱 NL - vless 46
+  - 🇳🇱 NL - vless 47
+  - 🇵🇱 PL - vless 48
+  - 🇵🇱 PL - vless 49
+  - 🇵🇱 PL - ss 50
+  - 🇸🇪 SE - vless 51
+  - 🇸🇬 SG - vless 52
+  - 🇸🇬 SG - vmess 53
+  - 🇸🇬 SG - vmess 54
+  - 🇸🇬 SG - vmess 55
   - 🇸🇬 SG - ss 56
   - 🇸🇬 SG - ss 57
-  - 🇸🇬 SG - ss 58
+  - 🇸🇬 SG - vless 58
   - 🇸🇬 SG - vless 59
   - 🇸🇬 SG - vless 60
-  - 🇸🇬 SG - vless 61
-  - 🇸🇬 SG - vless 62
+  - 🇸🇬 SG - ss 61
+  - 🇸🇬 SG - ss 62
   - 🇸🇬 SG - vless 63
   - 🇸🇬 SG - vless 64
   - 🇸🇬 SG - vless 65
@@ -815,102 +841,105 @@ proxy-groups:
   - 🇸🇬 SG - vless 67
   - 🇸🇬 SG - vless 68
   - 🇸🇬 SG - vless 69
-  - 🇸🇬 SG - vless 70
-  - 🇸🇬 SG - vless 71
-  - 🇸🇬 SG - vmess 72
-  - 🇸🇬 SG - hysteria2 73
-  - 🇸🇬 SG - hysteria2 74
-  - 🇸🇬 SG - ss 75
-  - 🇸🇬 SG - ss 76
-  - 🇸🇬 SG - ss 77
+  - 🇸🇬 SG - hysteria2 70
+  - 🇸🇬 SG - ss 71
+  - 🇸🇬 SG - ss 72
+  - 🇸🇬 SG - ss 73
+  - 🇸🇬 SG - vless 74
+  - 🇸🇬 SG - vless 75
+  - 🇸🇬 SG - vless 76
+  - 🇸🇬 SG - vless 77
   - 🇸🇬 SG - vless 78
   - 🇸🇬 SG - vless 79
   - 🇸🇬 SG - vless 80
-  - 🇸🇬 SG - vless 81
-  - 🇸🇬 SG - vless 82
-  - 🇸🇬 SG - vmess 83
+  - 🇸🇬 SG - hysteria2 81
+  - 🇸🇬 SG - hysteria2 82
+  - 🇸🇬 SG - hysteria2 83
   - 🇸🇬 SG - hysteria2 84
-  - 🇸🇬 SG - hysteria2 85
-  - 🇸🇬 SG - hysteria2 86
-  - 🇸🇬 SG - ss 87
-  - 🇸🇬 SG - vless 88
+  - 🇸🇬 SG - ss 85
+  - 🇸🇬 SG - ss 86
+  - 🇸🇬 SG - vless 87
+  - 🇸🇬 SG - hysteria2 88
   - 🇸🇬 SG - hysteria2 89
-  - 🇸🇬 SG - hysteria2 90
-  - 🇸🇬 SG - hysteria2 91
-  - 🇸🇬 SG - hysteria2 92
-  - 🇸🇬 SG - hysteria2 93
-  - 🇸🇬 SG - hysteria2 94
-  - 🇸🇬 SG - hysteria2 95
+  - 🇸🇬 SG - ss 90
+  - 🇸🇬 SG - ss 91
+  - 🇸🇬 SG - ss 92
+  - 🇸🇬 SG - ss 93
+  - 🇸🇬 SG - trojan 94
+  - 🇸🇬 SG - vless 95
   - 🇸🇬 SG - vless 96
-  - 🇹🇭 TH - vless 97
+  - 🇸🇬 SG - vless 97
+  - 🇸🇬 SG - hysteria2 98
+  - 🇸🇬 SG - vless 99
+  - 🇹🇭 TH - vless 100
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇦🇺 AU - vless 1
-  - 🇨🇭 CH - ss 2
+  - 🇦🇹 AT - ss 1
+  - 🇦🇺 AU - vless 2
   - 🇨🇭 CH - ss 3
   - 🇨🇭 CH - ss 4
   - 🇨🇭 CH - ss 5
-  - 🇩🇪 DE - vless 6
+  - 🇨🇭 CH - ss 6
   - 🇩🇪 DE - ss 7
-  - 🇩🇪 DE - vmess 8
-  - 🇪🇸 ES - ss 9
-  - 🇪🇸 ES - ss 10
-  - 🇫🇷 FR - ss 11
-  - 🇫🇷 FR - ss 12
-  - 🇫🇷 FR - ss 13
-  - 🇫🇷 FR - vless 14
-  - 🇫🇷 FR - ss 15
-  - 🇫🇷 FR - ss 16
+  - 🇩🇪 DE - vless 8
+  - 🇩🇪 DE - ss 9
+  - 🇩🇪 DE - ss 10
+  - 🇩🇪 DE - ss 11
+  - 🇩🇪 DE - hysteria2 12
+  - 🇩🇪 DE - vless 13
+  - 🇪🇸 ES - ss 14
+  - 🇫🇷 FR - hysteria2 15
+  - 🇫🇷 FR - hysteria2 16
   - 🇫🇷 FR - ss 17
-  - 🇬🇧 GB - vless 18
-  - 🇬🇧 GB - ss 19
-  - 🇬🇧 GB - ss 20
-  - 🇮🇹 IT - ss 21
-  - 🇮🇹 IT - ss 22
-  - 🇮🇹 IT - ss 23
+  - 🇫🇷 FR - ss 18
+  - 🇫🇷 FR - vless 19
+  - 🇬🇧 GB - vless 20
+  - 🇬🇧 GB - ss 21
+  - 🇬🇧 GB - ss 22
+  - 🇮🇪 IE - ss 23
   - 🇮🇹 IT - ss 24
   - 🇮🇹 IT - ss 25
   - 🇮🇹 IT - ss 26
   - 🇮🇹 IT - ss 27
-  - 🇳🇱 NL - ss 28
-  - 🇳🇱 NL - ss 29
-  - 🇳🇱 NL - ss 30
+  - 🇮🇹 IT - ss 28
+  - 🇮🇹 IT - ss 29
+  - 🇲🇾 MY - ss 30
   - 🇳🇱 NL - ss 31
   - 🇳🇱 NL - ss 32
   - 🇳🇱 NL - ss 33
   - 🇳🇱 NL - ss 34
   - 🇳🇱 NL - ss 35
   - 🇳🇱 NL - ss 36
-  - 🇳🇱 NL - ss 37
-  - 🇳🇱 NL - ss 38
-  - 🇳🇱 NL - vless 39
-  - 🇵🇱 PL - vless 40
-  - 🇸🇪 SE - ss 41
-  - 🇸🇪 SE - vless 42
-  - 🇸🇬 SG - vless 43
-  - 🇸🇬 SG - vmess 44
-  - 🇸🇬 SG - vmess 45
-  - 🇸🇬 SG - vmess 46
-  - 🇸🇬 SG - ss 47
-  - 🇸🇬 SG - ss 48
-  - 🇸🇬 SG - trojan 49
-  - 🇸🇬 SG - vless 50
-  - 🇸🇬 SG - vless 51
-  - 🇸🇬 SG - hysteria2 52
-  - 🇸🇬 SG - ss 53
-  - 🇸🇬 SG - ss 54
-  - 🇸🇬 SG - ss 55
+  - 🇳🇱 NL - hysteria2 37
+  - 🇳🇱 NL - hysteria2 38
+  - 🇳🇱 NL - ss 39
+  - 🇳🇱 NL - ss 40
+  - 🇳🇱 NL - ss 41
+  - 🇳🇱 NL - ss 42
+  - 🇳🇱 NL - ss 43
+  - 🇳🇱 NL - vless 44
+  - 🇳🇱 NL - vless 45
+  - 🇳🇱 NL - vless 46
+  - 🇳🇱 NL - vless 47
+  - 🇵🇱 PL - vless 48
+  - 🇵🇱 PL - vless 49
+  - 🇵🇱 PL - ss 50
+  - 🇸🇪 SE - vless 51
+  - 🇸🇬 SG - vless 52
+  - 🇸🇬 SG - vmess 53
+  - 🇸🇬 SG - vmess 54
+  - 🇸🇬 SG - vmess 55
   - 🇸🇬 SG - ss 56
   - 🇸🇬 SG - ss 57
-  - 🇸🇬 SG - ss 58
+  - 🇸🇬 SG - vless 58
   - 🇸🇬 SG - vless 59
   - 🇸🇬 SG - vless 60
-  - 🇸🇬 SG - vless 61
-  - 🇸🇬 SG - vless 62
+  - 🇸🇬 SG - ss 61
+  - 🇸🇬 SG - ss 62
   - 🇸🇬 SG - vless 63
   - 🇸🇬 SG - vless 64
   - 🇸🇬 SG - vless 65
@@ -918,34 +947,37 @@ proxy-groups:
   - 🇸🇬 SG - vless 67
   - 🇸🇬 SG - vless 68
   - 🇸🇬 SG - vless 69
-  - 🇸🇬 SG - vless 70
-  - 🇸🇬 SG - vless 71
-  - 🇸🇬 SG - vmess 72
-  - 🇸🇬 SG - hysteria2 73
-  - 🇸🇬 SG - hysteria2 74
-  - 🇸🇬 SG - ss 75
-  - 🇸🇬 SG - ss 76
-  - 🇸🇬 SG - ss 77
+  - 🇸🇬 SG - hysteria2 70
+  - 🇸🇬 SG - ss 71
+  - 🇸🇬 SG - ss 72
+  - 🇸🇬 SG - ss 73
+  - 🇸🇬 SG - vless 74
+  - 🇸🇬 SG - vless 75
+  - 🇸🇬 SG - vless 76
+  - 🇸🇬 SG - vless 77
   - 🇸🇬 SG - vless 78
   - 🇸🇬 SG - vless 79
   - 🇸🇬 SG - vless 80
-  - 🇸🇬 SG - vless 81
-  - 🇸🇬 SG - vless 82
-  - 🇸🇬 SG - vmess 83
+  - 🇸🇬 SG - hysteria2 81
+  - 🇸🇬 SG - hysteria2 82
+  - 🇸🇬 SG - hysteria2 83
   - 🇸🇬 SG - hysteria2 84
-  - 🇸🇬 SG - hysteria2 85
-  - 🇸🇬 SG - hysteria2 86
-  - 🇸🇬 SG - ss 87
-  - 🇸🇬 SG - vless 88
+  - 🇸🇬 SG - ss 85
+  - 🇸🇬 SG - ss 86
+  - 🇸🇬 SG - vless 87
+  - 🇸🇬 SG - hysteria2 88
   - 🇸🇬 SG - hysteria2 89
-  - 🇸🇬 SG - hysteria2 90
-  - 🇸🇬 SG - hysteria2 91
-  - 🇸🇬 SG - hysteria2 92
-  - 🇸🇬 SG - hysteria2 93
-  - 🇸🇬 SG - hysteria2 94
-  - 🇸🇬 SG - hysteria2 95
+  - 🇸🇬 SG - ss 90
+  - 🇸🇬 SG - ss 91
+  - 🇸🇬 SG - ss 92
+  - 🇸🇬 SG - ss 93
+  - 🇸🇬 SG - trojan 94
+  - 🇸🇬 SG - vless 95
   - 🇸🇬 SG - vless 96
-  - 🇹🇭 TH - vless 97
+  - 🇸🇬 SG - vless 97
+  - 🇸🇬 SG - hysteria2 98
+  - 🇸🇬 SG - vless 99
+  - 🇹🇭 TH - vless 100
 rules:
 - GEOIP,LAN,DIRECT
 - MATCH,PROXIES
