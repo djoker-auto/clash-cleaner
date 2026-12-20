@@ -12,16 +12,15 @@ proxies:
   name: 🇦🇺 AU - ss 1
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.18.209
+  server: 155.117.215.9
   type: ss
   udp: true
-- name: 🇦🇺 AU - trojan 2
-  password: UX82473651
-  port: 443
-  server: 87.121.33.34
-  skip-cert-verify: true
-  sni: liked-doe.otter826.click
-  type: trojan
+- cipher: aes-256-gcm
+  name: 🇦🇺 AU - ss 2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.18.209
+  type: ss
   udp: true
 - name: 🇦🇺 AU - trojan 3
   password: UX82473651
@@ -35,7 +34,7 @@ proxies:
   password: UX82473651
   port: 443
   server: 87.121.33.113
-  skip-cert-verify: true
+  skip-cert-verify: false
   sni: glad-mallard.otter826.click
   type: trojan
   udp: true
@@ -46,14 +45,29 @@ proxies:
   port: 1270
   server: 155.117.215.8
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇦🇺 AU - ss 6
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 155.117.215.18
+  type: ss
+  udp: true
+- name: 🇦🇺 AU - trojan 7
+  password: UX82473651
+  port: 443
+  server: 87.121.33.34
+  skip-cert-verify: true
+  sni: liked-doe.otter826.click
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
-  name: 🇦🇺 AU - vmess 6
+  name: 🇦🇺 AU - vmess 8
   network: tcp
   port: 11371
   server: 155.117.215.15
@@ -63,21 +77,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇦🇺 AU - ss 7
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 155.117.215.18
-  type: ss
-  udp: true
-- name: 🇦🇺 AU - trojan 8
-  password: UX82473651
-  port: 443
-  server: inviting-serval.otter826.click
-  skip-cert-verify: true
-  sni: ''
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇦🇺 AU - vmess 9
@@ -106,42 +105,47 @@ proxies:
   password: UX82473651
   port: 443
   server: liked-doe.otter826.click
-  skip-cert-verify: true
-  sni: liked-doe.otter826.click
-  type: trojan
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇦🇺 AU - ss 12
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 155.117.215.9
-  type: ss
-  udp: true
-- name: 🇦🇺 AU - trojan 13
-  password: UX82473651
-  port: 443
-  server: glad-mallard.otter826.click
   skip-cert-verify: false
   sni: ''
   type: trojan
   udp: true
-- name: 🇩🇪 DE - vless 14
+- name: 🇦🇺 AU - trojan 12
+  password: UX82473651
+  port: 443
+  server: glad-mallard.otter826.click
+  skip-cert-verify: true
+  sni: glad-mallard.otter826.click
+  type: trojan
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇨🇭 CH - ss 13
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇨🇭 CH - ss 14
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.50.214.5
+  type: ss
+  udp: true
+- name: 🇩🇪 DE - vless 15
   network: grpc
   port: 2083
   server: 212.135.103.185
   type: vless
   udp: true
   uuid: 13547a7b-9bb1-4a0a-ac3e-5b47b4c796c5
-- alterId: 0
-  cipher: auto
-  name: 🇬🇧 GB - vmess 15
-  network: tcp
-  port: 80
-  server: 212.74.39.66
-  type: vmess
+- cipher: aes-256-gcm
+  name: 🇬🇧 GB - ss 16
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.134.9
+  type: ss
   udp: true
-  uuid: 8204da81-130d-4236-881a-5c99d44a41e3
-- name: 🇬🇧 GB - vless 16
+- name: 🇬🇧 GB - vless 17
   network: tcp
   port: 4443
   server: 57.129.131.200
@@ -149,22 +153,34 @@ proxies:
   udp: true
   uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - cipher: aes-256-gcm
-  name: 🇲🇽 MX - ss 17
+  name: 🇲🇽 MX - ss 18
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 178.93.231.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇲🇽 MX - ss 18
+  name: 🇲🇽 MX - ss 19
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.242.20.36
+  server: 151.242.20.18
   type: ss
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 MX - vmess 19
+  name: 🇲🇽 MX - vmess 20
+  network: tcp
+  port: 1270
+  server: 151.242.20.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇲🇽 MX - vmess 21
   network: tcp
   port: 11371
   server: 151.242.20.15
@@ -176,10 +192,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇲🇽 MX - vmess 20
+  name: 🇲🇽 MX - vmess 22
   network: tcp
-  port: 1270
-  server: 151.242.20.35
+  port: 11371
+  server: 151.242.20.6
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -187,7 +203,7 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇲🇾 MY - ss 21
+  name: 🇲🇾 MY - ss 23
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 152.233.3.33
@@ -195,7 +211,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: 🇲🇾 MY - vmess 22
+  name: 🇲🇾 MY - vmess 24
   network: tcp
   port: 1270
   server: 152.233.3.33
@@ -205,27 +221,13 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-cfb
-  name: 🇲🇾 MY - ss 23
-  password: amazonskr05
+- name: 🇸🇬 SG - hysteria2 25
+  password: 432a6c28-d3f3-4738-9324-a94141ae01f4
   port: 443
-  server: 47.254.207.124
-  type: ss
-  udp: true
-- name: 🇸🇬 SG - hysteria2 24
-  password: f87376e17da040ed04c9665ce8972930
-  port: 50160
-  server: 138.2.73.238
-  skip-cert-verify: true
-  sni: 138.2.73.238,sg
+  server: 84.32.23.103
+  skip-cert-verify: false
+  sni: hy-direct-sg.w-mebel.pro
   type: hysteria2
-- cipher: aes-256-gcm
-  name: 🇸🇬 SG - ss 25
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: 🇸🇬 SG - ss 26
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -237,12 +239,26 @@ proxies:
   name: 🇸🇬 SG - ss 27
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 164.37.216.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG - ss 28
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 155.117.141.9
   type: ss
   udp: true
+- name: 🇸🇬 SG - vless 29
+  network: ws
+  port: 8080
+  server: 104.24.197.20
+  type: vless
+  udp: true
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 28
+  name: 🇸🇬 SG - vmess 30
   network: tcp
   port: 1270
   server: 178.83.114.107
@@ -254,36 +270,12 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 29
-  network: tcp
-  port: 11371
-  server: 87.229.48.6
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 30
-  network: tcp
-  port: 11371
-  server: 158.173.246.98
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: 🇸🇬 SG - vmess 31
   network: tcp
   port: 1270
   server: 178.83.114.44
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
@@ -291,66 +283,6 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇸🇬 SG - vmess 32
-  network: tcp
-  port: 1270
-  server: 155.117.141.8
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 33
-  network: tcp
-  port: 11371
-  server: 155.117.141.15
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 34
-  network: raw
-  port: 1270
-  server: 178.83.114.26
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 35
-  network: tcp
-  port: 1270
-  server: 178.83.114.89
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 36
-  network: tcp
-  port: 11371
-  server: 178.83.114.69
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 37
   network: tcp
   port: 1270
   server: 147.136.86.8
@@ -362,10 +294,46 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 38
+  name: 🇸🇬 SG - vmess 33
   network: tcp
   port: 11371
-  server: 178.83.114.60
+  server: 87.229.48.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 34
+  network: tcp
+  port: 1270
+  server: 87.229.48.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 35
+  network: raw
+  port: 1270
+  server: 178.83.114.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 36
+  network: tcp
+  port: 11371
+  server: 178.83.114.87
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -374,12 +342,36 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 39
+  name: 🇸🇬 SG - vmess 37
   network: tcp
   port: 11371
-  server: 178.83.114.96
+  server: 178.83.114.60
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 38
+  network: raw
+  port: 1270
+  server: 178.83.114.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 39
+  network: tcp
+  port: 1270
+  server: 178.83.114.53
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
@@ -389,7 +381,7 @@ proxies:
   name: 🇸🇬 SG - vmess 40
   network: tcp
   port: 1270
-  server: 155.117.141.17
+  server: 178.83.114.89
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -403,7 +395,7 @@ proxies:
   port: 11371
   server: 178.83.114.51
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
@@ -411,6 +403,18 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇸🇬 SG - vmess 42
+  network: raw
+  port: 11371
+  server: 178.83.114.96
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 43
   network: tcp
   port: 1270
   server: 178.83.114.62
@@ -422,22 +426,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 43
-  network: tcp
-  port: 11371
-  server: 178.83.114.33
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
   name: 🇸🇬 SG - vmess 44
-  network: raw
-  port: 11371
-  server: 178.83.114.114
+  network: tcp
+  port: 1270
+  server: 178.83.114.80
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -449,9 +441,9 @@ proxies:
   name: 🇸🇬 SG - vmess 45
   network: tcp
   port: 1270
-  server: 178.83.114.71
+  server: 178.83.114.35
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
@@ -459,189 +451,6 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇸🇬 SG - vmess 46
-  network: tcp
-  port: 11371
-  server: 178.83.114.15
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 47
-  network: tcp
-  port: 1270
-  server: 178.83.114.35
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 48
-  network: tcp
-  port: 1270
-  server: 217.119.143.10
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 49
-  network: raw
-  port: 1270
-  server: 178.83.114.80
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 50
-  network: tcp
-  port: 1270
-  server: 178.83.114.116
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 51
-  network: raw
-  port: 11371
-  server: 178.83.114.78
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 52
-  network: tcp
-  port: 1270
-  server: 158.173.142.208
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 53
-  network: tcp
-  port: 11371
-  server: 217.119.143.8
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 54
-  network: tcp
-  port: 11371
-  server: 178.83.114.24
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 55
-  network: tcp
-  port: 11371
-  server: 178.83.114.87
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇸🇬 SG - ss 56
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 155.117.141.18
-  type: ss
-  udp: true
-- name: 🇸🇬 SG - trojan 57
-  password: UX82473651
-  port: 443
-  server: 45.135.228.80
-  skip-cert-verify: true
-  sni: faithful-lemming.otter826.click
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 58
-  network: tcp
-  port: 11371
-  server: 178.83.114.105
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 59
-  network: tcp
-  port: 11371
-  server: 147.136.86.6
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 60
-  network: raw
-  port: 1270
-  server: 178.83.114.98
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 61
-  network: tcp
-  port: 1270
-  server: 178.83.114.17
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 62
   network: tcp
   port: 11371
   server: 178.83.114.42
@@ -653,31 +462,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 63
-  network: tcp
-  port: 1270
-  server: 178.83.114.53
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 64
-  network: tcp
-  port: 1270
-  server: 149.88.107.38
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 🇸🇬 SG - vmess 65
+  name: 🇸🇬 SG - vmess 47
   network: tcp
   port: 11371
   server: 158.173.247.130
@@ -689,10 +474,46 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 66
+  name: 🇸🇬 SG - vmess 48
   network: tcp
   port: 1270
-  server: 87.229.48.8
+  server: 178.83.114.71
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 49
+  network: raw
+  port: 11371
+  server: 178.83.114.114
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 50
+  network: tcp
+  port: 11371
+  server: 155.117.141.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 51
+  network: tcp
+  port: 11371
+  server: 147.136.86.6
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -701,56 +522,251 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: none
-  name: 🇸🇬 SG - vmess 67
+  name: 🇸🇬 SG - vmess 52
   network: tcp
   port: 18000
   server: 149.88.23.207
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 53
+  network: tcp
+  port: 11371
+  server: 178.83.114.24
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 54
+  network: raw
+  port: 11371
+  server: 178.83.114.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 55
+  network: tcp
+  port: 1270
+  server: 158.173.142.208
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 56
+  network: raw
+  port: 11371
+  server: 178.83.114.15
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 57
+  network: tcp
+  port: 1270
+  server: 178.83.114.116
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 58
+  network: tcp
+  port: 11371
+  server: 178.83.114.33
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 59
+  network: tcp
+  port: 11371
+  server: 158.173.246.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 60
+  network: raw
+  port: 11371
+  server: 178.83.114.69
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 61
+  network: tcp
+  port: 1270
+  server: 217.119.143.10
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: 🇸🇬 SG - ss 68
+  name: 🇸🇬 SG - ss 62
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.107.74
+  server: 158.173.247.130
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇸🇬 SG - ss 69
+  name: 🇸🇬 SG - ss 63
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 149.88.106.74
-  type: ss
-  udp: true
-- cipher: rc4-md5
-  name: 🇸🇬 SG - ss 70
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 68.183.227.4
+  server: 149.88.107.42
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: 🇸🇬 SG - ss 71
+  name: 🇸🇬 SG - ss 64
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 164.37.216.9
+  server: 155.117.141.18
   type: ss
   udp: true
-- cipher: rc4-md5
-  name: 🇸🇬 SG - ss 72
-  password: 14fFPrbezE3HDZzsMOr6
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG - ss 65
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  type: ss
+  udp: true
+- name: 🇸🇬 SG - trojan 66
+  password: UX82473651
+  port: 443
+  server: 45.135.228.80
+  skip-cert-verify: true
+  sni: faithful-lemming.otter826.click
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 67
+  network: tcp
+  port: 11371
+  server: 178.83.114.105
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 68
+  network: tcp
+  port: 1270
+  server: 155.117.141.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 69
+  network: tcp
+  port: 11371
+  server: 217.119.143.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 70
+  network: tcp
+  port: 1270
+  server: 155.117.141.8
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 71
+  network: tcp
+  port: 1270
+  server: 149.88.107.38
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 SG - vmess 72
+  network: raw
+  port: 1270
+  server: 178.83.114.98
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇸🇬 SG - hysteria2 73
+  password: f87376e17da040ed04c9665ce8972930
+  port: 50160
+  server: 138.2.73.238
+  skip-cert-verify: true
+  sni: 138.2.73.238
+  type: hysteria2
+- name: 🇸🇬 SG - hysteria2 74
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  port: 16435
+  server: zaobasg.890718.xyz
+  skip-cert-verify: true
+  sni: zaobasg.890718.xyz%2csg
+  type: hysteria2
+- name: 🇸🇬 SG - vless 75
+  network: ws
   port: 8080
-  server: 68.183.227.180
-  type: ss
+  server: 104.18.30.133
+  type: vless
   udp: true
-- cipher: rc4-md5
-  name: 🇸🇬 SG - ss 73
-  password: 14fFPrbezE3HDZzsMOr6
-  port: 8080
-  server: 128.1.186.132
-  type: ss
-  udp: true
-- name: 🇸🇬 SG - vless 74
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+- name: 🇸🇬 SG - vless 76
   network: ws
   port: 8080
   server: 172.67.66.177
@@ -759,8 +775,8 @@ proxies:
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 75
-  network: tcp
+  name: 🇸🇬 SG - vmess 77
+  network: raw
   port: 18000
   server: 149.88.23.202
   type: vmess
@@ -768,7 +784,7 @@ proxies:
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - alterId: 0
   cipher: auto
-  name: 🇸🇬 SG - vmess 76
+  name: 🇸🇬 SG - vmess 78
   network: tcp
   port: 1270
   server: 149.88.107.51
@@ -778,89 +794,103 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: 🇸🇬 SG - ss 77
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.42
-  type: ss
-  udp: true
-- cipher: 2022-blake3-aes-256-gcm
-  name: 🇸🇬 SG - ss 78
-  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
-  port: 14384
-  server: 129.150.59.74
+- cipher: rc4-md5
+  name: 🇸🇬 SG - ss 79
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.235.240
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: 🇸🇬 SG - ss 79
+  name: 🇸🇬 SG - ss 80
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 68.183.227.4
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇸🇬 SG - ss 81
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇸🇬 SG - ss 82
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 128.1.186.132
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: 🇸🇬 SG - ss 83
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 128.199.172.224
   type: ss
   udp: true
-- name: 🇸🇬 SG - vless 80
+- cipher: 2022-blake3-aes-256-gcm
+  name: 🇸🇬 SG - ss 84
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+  port: 14384
+  server: 129.150.59.74
+  type: ss
+  udp: true
+- name: 🇸🇬 SG - vless 85
   network: ws
   port: 8080
-  server: 104.18.20.69
+  server: 104.26.12.54
   type: vless
   udp: true
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 81
-  network: ws
-  port: 8080
-  server: 172.67.68.157
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇸🇬 SG - vless 82
-  network: ws
-  port: 8080
-  server: 104.26.12.31
-  type: vless
-  udp: true
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-- name: 🇹🇭 TH - vless 83
+- name: 🇹🇭 TH - vless 86
   network: ws
   port: 80
   server: aisplay.ais.co.th
   type: vless
   udp: true
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+- cipher: aes-256-gcm
+  name: 🇻🇳 VN - ss 87
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 171.244.3.121
+  type: ss
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇦🇺 AU - ss 1
-  - 🇦🇺 AU - trojan 2
+  - 🇦🇺 AU - ss 2
   - 🇦🇺 AU - trojan 3
   - 🇦🇺 AU - trojan 4
   - 🇦🇺 AU - vmess 5
-  - 🇦🇺 AU - vmess 6
-  - 🇦🇺 AU - ss 7
-  - 🇦🇺 AU - trojan 8
+  - 🇦🇺 AU - ss 6
+  - 🇦🇺 AU - trojan 7
+  - 🇦🇺 AU - vmess 8
   - 🇦🇺 AU - vmess 9
   - 🇦🇺 AU - vmess 10
   - 🇦🇺 AU - trojan 11
-  - 🇦🇺 AU - ss 12
-  - 🇦🇺 AU - trojan 13
-  - 🇩🇪 DE - vless 14
-  - 🇬🇧 GB - vmess 15
-  - 🇬🇧 GB - vless 16
-  - 🇲🇽 MX - ss 17
+  - 🇦🇺 AU - trojan 12
+  - 🇨🇭 CH - ss 13
+  - 🇨🇭 CH - ss 14
+  - 🇩🇪 DE - vless 15
+  - 🇬🇧 GB - ss 16
+  - 🇬🇧 GB - vless 17
   - 🇲🇽 MX - ss 18
-  - 🇲🇽 MX - vmess 19
+  - 🇲🇽 MX - ss 19
   - 🇲🇽 MX - vmess 20
-  - 🇲🇾 MY - ss 21
-  - 🇲🇾 MY - vmess 22
+  - 🇲🇽 MX - vmess 21
+  - 🇲🇽 MX - vmess 22
   - 🇲🇾 MY - ss 23
-  - 🇸🇬 SG - hysteria2 24
-  - 🇸🇬 SG - ss 25
+  - 🇲🇾 MY - vmess 24
+  - 🇸🇬 SG - hysteria2 25
   - 🇸🇬 SG - ss 26
   - 🇸🇬 SG - ss 27
-  - 🇸🇬 SG - vmess 28
-  - 🇸🇬 SG - vmess 29
+  - 🇸🇬 SG - ss 28
+  - 🇸🇬 SG - vless 29
   - 🇸🇬 SG - vmess 30
   - 🇸🇬 SG - vmess 31
   - 🇸🇬 SG - vmess 32
@@ -887,34 +917,38 @@ proxy-groups:
   - 🇸🇬 SG - vmess 53
   - 🇸🇬 SG - vmess 54
   - 🇸🇬 SG - vmess 55
-  - 🇸🇬 SG - ss 56
-  - 🇸🇬 SG - trojan 57
+  - 🇸🇬 SG - vmess 56
+  - 🇸🇬 SG - vmess 57
   - 🇸🇬 SG - vmess 58
   - 🇸🇬 SG - vmess 59
   - 🇸🇬 SG - vmess 60
   - 🇸🇬 SG - vmess 61
-  - 🇸🇬 SG - vmess 62
-  - 🇸🇬 SG - vmess 63
-  - 🇸🇬 SG - vmess 64
-  - 🇸🇬 SG - vmess 65
-  - 🇸🇬 SG - vmess 66
+  - 🇸🇬 SG - ss 62
+  - 🇸🇬 SG - ss 63
+  - 🇸🇬 SG - ss 64
+  - 🇸🇬 SG - ss 65
+  - 🇸🇬 SG - trojan 66
   - 🇸🇬 SG - vmess 67
-  - 🇸🇬 SG - ss 68
-  - 🇸🇬 SG - ss 69
-  - 🇸🇬 SG - ss 70
-  - 🇸🇬 SG - ss 71
-  - 🇸🇬 SG - ss 72
-  - 🇸🇬 SG - ss 73
-  - 🇸🇬 SG - vless 74
-  - 🇸🇬 SG - vmess 75
-  - 🇸🇬 SG - vmess 76
-  - 🇸🇬 SG - ss 77
-  - 🇸🇬 SG - ss 78
+  - 🇸🇬 SG - vmess 68
+  - 🇸🇬 SG - vmess 69
+  - 🇸🇬 SG - vmess 70
+  - 🇸🇬 SG - vmess 71
+  - 🇸🇬 SG - vmess 72
+  - 🇸🇬 SG - hysteria2 73
+  - 🇸🇬 SG - hysteria2 74
+  - 🇸🇬 SG - vless 75
+  - 🇸🇬 SG - vless 76
+  - 🇸🇬 SG - vmess 77
+  - 🇸🇬 SG - vmess 78
   - 🇸🇬 SG - ss 79
-  - 🇸🇬 SG - vless 80
-  - 🇸🇬 SG - vless 81
-  - 🇸🇬 SG - vless 82
-  - 🇹🇭 TH - vless 83
+  - 🇸🇬 SG - ss 80
+  - 🇸🇬 SG - ss 81
+  - 🇸🇬 SG - ss 82
+  - 🇸🇬 SG - ss 83
+  - 🇸🇬 SG - ss 84
+  - 🇸🇬 SG - vless 85
+  - 🇹🇭 TH - vless 86
+  - 🇻🇳 VN - ss 87
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -922,34 +956,34 @@ proxy-groups:
   tolerance: 100
   proxies:
   - 🇦🇺 AU - ss 1
-  - 🇦🇺 AU - trojan 2
+  - 🇦🇺 AU - ss 2
   - 🇦🇺 AU - trojan 3
   - 🇦🇺 AU - trojan 4
   - 🇦🇺 AU - vmess 5
-  - 🇦🇺 AU - vmess 6
-  - 🇦🇺 AU - ss 7
-  - 🇦🇺 AU - trojan 8
+  - 🇦🇺 AU - ss 6
+  - 🇦🇺 AU - trojan 7
+  - 🇦🇺 AU - vmess 8
   - 🇦🇺 AU - vmess 9
   - 🇦🇺 AU - vmess 10
   - 🇦🇺 AU - trojan 11
-  - 🇦🇺 AU - ss 12
-  - 🇦🇺 AU - trojan 13
-  - 🇩🇪 DE - vless 14
-  - 🇬🇧 GB - vmess 15
-  - 🇬🇧 GB - vless 16
-  - 🇲🇽 MX - ss 17
+  - 🇦🇺 AU - trojan 12
+  - 🇨🇭 CH - ss 13
+  - 🇨🇭 CH - ss 14
+  - 🇩🇪 DE - vless 15
+  - 🇬🇧 GB - ss 16
+  - 🇬🇧 GB - vless 17
   - 🇲🇽 MX - ss 18
-  - 🇲🇽 MX - vmess 19
+  - 🇲🇽 MX - ss 19
   - 🇲🇽 MX - vmess 20
-  - 🇲🇾 MY - ss 21
-  - 🇲🇾 MY - vmess 22
+  - 🇲🇽 MX - vmess 21
+  - 🇲🇽 MX - vmess 22
   - 🇲🇾 MY - ss 23
-  - 🇸🇬 SG - hysteria2 24
-  - 🇸🇬 SG - ss 25
+  - 🇲🇾 MY - vmess 24
+  - 🇸🇬 SG - hysteria2 25
   - 🇸🇬 SG - ss 26
   - 🇸🇬 SG - ss 27
-  - 🇸🇬 SG - vmess 28
-  - 🇸🇬 SG - vmess 29
+  - 🇸🇬 SG - ss 28
+  - 🇸🇬 SG - vless 29
   - 🇸🇬 SG - vmess 30
   - 🇸🇬 SG - vmess 31
   - 🇸🇬 SG - vmess 32
@@ -976,34 +1010,38 @@ proxy-groups:
   - 🇸🇬 SG - vmess 53
   - 🇸🇬 SG - vmess 54
   - 🇸🇬 SG - vmess 55
-  - 🇸🇬 SG - ss 56
-  - 🇸🇬 SG - trojan 57
+  - 🇸🇬 SG - vmess 56
+  - 🇸🇬 SG - vmess 57
   - 🇸🇬 SG - vmess 58
   - 🇸🇬 SG - vmess 59
   - 🇸🇬 SG - vmess 60
   - 🇸🇬 SG - vmess 61
-  - 🇸🇬 SG - vmess 62
-  - 🇸🇬 SG - vmess 63
-  - 🇸🇬 SG - vmess 64
-  - 🇸🇬 SG - vmess 65
-  - 🇸🇬 SG - vmess 66
+  - 🇸🇬 SG - ss 62
+  - 🇸🇬 SG - ss 63
+  - 🇸🇬 SG - ss 64
+  - 🇸🇬 SG - ss 65
+  - 🇸🇬 SG - trojan 66
   - 🇸🇬 SG - vmess 67
-  - 🇸🇬 SG - ss 68
-  - 🇸🇬 SG - ss 69
-  - 🇸🇬 SG - ss 70
-  - 🇸🇬 SG - ss 71
-  - 🇸🇬 SG - ss 72
-  - 🇸🇬 SG - ss 73
-  - 🇸🇬 SG - vless 74
-  - 🇸🇬 SG - vmess 75
-  - 🇸🇬 SG - vmess 76
-  - 🇸🇬 SG - ss 77
-  - 🇸🇬 SG - ss 78
+  - 🇸🇬 SG - vmess 68
+  - 🇸🇬 SG - vmess 69
+  - 🇸🇬 SG - vmess 70
+  - 🇸🇬 SG - vmess 71
+  - 🇸🇬 SG - vmess 72
+  - 🇸🇬 SG - hysteria2 73
+  - 🇸🇬 SG - hysteria2 74
+  - 🇸🇬 SG - vless 75
+  - 🇸🇬 SG - vless 76
+  - 🇸🇬 SG - vmess 77
+  - 🇸🇬 SG - vmess 78
   - 🇸🇬 SG - ss 79
-  - 🇸🇬 SG - vless 80
-  - 🇸🇬 SG - vless 81
-  - 🇸🇬 SG - vless 82
-  - 🇹🇭 TH - vless 83
+  - 🇸🇬 SG - ss 80
+  - 🇸🇬 SG - ss 81
+  - 🇸🇬 SG - ss 82
+  - 🇸🇬 SG - ss 83
+  - 🇸🇬 SG - ss 84
+  - 🇸🇬 SG - vless 85
+  - 🇹🇭 TH - vless 86
+  - 🇻🇳 VN - ss 87
 rules:
 - GEOIP,LAN,DIRECT
 - MATCH,PROXIES
